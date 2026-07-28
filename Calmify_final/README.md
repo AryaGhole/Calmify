@@ -1,107 +1,169 @@
-# Sukoon 
-This is a stress-relieving website project made for the hackathon [Hackofiesta](https://hack.iiitl.ac.in/). 
-This project is under the theme **Healthcare.**
-This was our first hackathon.
+# 🌿 Calmify
 
-## 📃 Description 
-"Welcome to our stress-relieving website : [Sukoon](https://sukoon-stress-free.netlify.app/)! Here, you'll find a variety of tools and resources to help you manage and reduce stress in your daily life. From carefully crafted playlists and relaxing podcasts, to articles and tips on stress management techniques, our goal is to provide you with a one-stop-shop for all of your stress-relief needs. Whether you're looking for a quick break during a hectic workday, or a longer practice to unwind at night, we've got you covered. Take a look around, try out some of our resources, and let us know if there's anything we can do to improve your experience. Remember, taking care of yourself is just as important as taking care of your work and projects, so don't hesitate to make time for stress relief in your busy schedule."
+> *Your Personal Mental Wellness Companion*
 
-## Website Link-
-<a href="https://sukoon-stress-free.netlify.app/">Sukoon</a>
+<p align="center">
 
-## 🕊 Our Tagline 
-The one step solution to get relief from your stress.
-Live a stress-free life.
+![HTML](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 
-## 📝 Table of Contents
-- [Problem it Solves](#problem_statement)
-- [Services](#services)
-- [Get Started](#getStarted)
-- [Logo](#logo)
-- [Screenshots](#screenshots)
-- [Technology Stack](#tech_stack)
-- [Open-Source program](#open_source_programs)
-- [Project Admin](#admin)
-- [Contributors](#contributors)
+</p>
 
-## 🔎 Problems it Solves: <a name = "problem_statement"></a>
-- Gives mental peace 🧘‍♀️
-- Reduces stress
-- Refreshes mood
-- Entertains people
-- Motivates people
-- Helps people to lead a healthy and succesful life.
+---
 
-## 💼 Our Services <a name = "services"></a>
-- **Audio Therapy:**
-  Browse through our collections of recommended peacful music, motivational podcasts, and inspirational audiobooks. 
-- **Reading Therapy:**
-  Browse through some inspirational quotes, book summaries, videos, and reccomended books to read when your are stressed out.
-- **Yoga Therapy**
-  Discover the benefits of yoga, read about popular yoga poses, and watch video tutoroials that you can follow along with.
-- **Laughing Therapy**
-- **Talking Therapy**
-  Find out if you are someone who can benefit from talking therapy and go through our provided articles and videos about talking therapy to help manage depression, anxiety, and stress.
-- **Consult A Doctor**
-  Sukoon provides you with a list of experienced professionals that you can contact if you want to take the next step in handling your stress. 
+# 💙 About Calmify
 
-## 🚀  Get Started <a name = "getStarted"></a>
-Every contribution counts.
-1. Ensure that you have Git installed and working properly.
-2. Fork the repo by clicking on 'Fork' above.
-3. Clone the project by running git clone <forked_project_url>.
-4. Confused about where to start? Check out [good-first-issue](https://github.com/Susmita-Dey/Sukoon/labels/good%20first%20issue).
-5. Make a separate branch with the issue name ex. issue#485.
-6. You are good to go. Change the code and we will be waiting for your exciting PRs.
+Calmify is a web-based mental wellness platform designed to help individuals reduce stress, improve emotional well-being, and build healthier daily habits.
 
-For contributing guidelines and standards, visit [contributing.md](https://github.com/Susmita-Dey/Sukoon/blob/main/CONTRIBUTING.md).
+The platform provides interactive self-care tools such as guided breathing exercises, meditation resources, mood tracking, motivational content, journaling, relaxing music, and an AI-powered chatbot to support users during stressful situations.
 
-## Our Logo <a name = "logo"></a>
-<img src="./logo.png" width=140px height=110px alt="logo">
+Our goal is to make mental wellness more accessible through a simple and user-friendly digital experience.
 
-## 📸 Screenshots <a name = "screenshots"></a>
-![readmeBanner](https://user-images.githubusercontent.com/98955085/184510782-3f699206-4768-4b3a-aa6d-40c924e13578.png)
+---
 
-## Tech Stack <a name = "tech_stack"></a>
-<img alt="HTML5" src="https://img.shields.io/badge/html5-%23fca9ae.svg?style=for-the-badge&logo=html5&logoColor=140200"/>
-<img alt="CSS3" src="https://img.shields.io/badge/css3-%23ffd2ce.svg?style=for-the-badge&logo=css3&logoColor=140200"/>
-<img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23e4626b.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
+# ✨ Features
 
-## Open Source Programs  <a name = "open_source_programs"></a>
- 
-<table>
-<tr>
- <td align="center">
-<a href="https://ssoc.devfolio.co/"><img src="https://user-images.githubusercontent.com/72400676/182021806-e7439fdd-8f9b-46a6-a1da-0bf731bbe379.png" width=100px height=100px /><br /><sub><b>Social Summer Of Code 2022</b></sub></a>
- </td>
- <td align="center">
-<a href="https://hacktoberfest.com/"><img src="https://user-images.githubusercontent.com/79099734/195970153-ee19d55b-20fc-4ddb-a91d-000773699c37.png" width=100px height=100px /><br /><sub><b>Hacktoberfest 2022</b></sub></a>
- </td>
- </tr>
-</table>
+## 🧠 AI Chatbot
+- AI-powered emotional support
+- Wellness guidance
+- Mental health assistance
 
-## 😎 Project Admin <a name = "admin"></a>
+## 😊 Mood Tracker
+- Track daily emotions
+- Understand mood patterns
+- Monitor emotional well-being
 
-<table>
-  <tr>
-<td align="center"><a href="https://github.com/Susmita-Dey"><img src="https://avatars.githubusercontent.com/u/79099734?v=4" width="100px;" alt=""/><br /><sub><b>Susmita Dey</b></sub></a></td>
-  </tr>
-</table>
+## 📝 Journal
+- Daily journaling
+- Self-reflection
+- Emotional expression
 
-<h2>Project Contributors⭐</h2>   <a name = "contributors"></a>
-<table align="center">
-<tr>
-<td>
-<a href="https://github.com/Susmita-Dey/Sukoon/graphs/contributors" align="center">
-  <img src="https://contrib.rocks/image?repo=Susmita-Dey/Sukoon" /> 
-</a>
-</td>
-</tr>
-</table>
+## 🌬️ Breathing Exercises
+- Guided breathing sessions
+- Stress relief
+- Relaxation techniques
+
+## 🧘 Meditation
+- Beginner-friendly meditation
+- Mindfulness exercises
+- Calm sessions
+
+## 🎵 Relaxing Music
+- Peaceful music
+- Nature sounds
+- Focus playlists
+
+## 💬 Motivational Quotes
+- Positive affirmations
+- Daily inspiration
+- Self-improvement content
+
+---
+
+# 🎯 Problem Statement
+
+Mental stress has become increasingly common among students and working professionals.
+
+Many people struggle to find a single platform that combines stress management resources, emotional support, mindfulness exercises, and self-care tools in one place.
+
+Calmify addresses this challenge by bringing together multiple wellness resources within a single web application.
+
+---
+
+# 🚀 Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- OpenAI API (AI Chatbot)
+
+---
+
+# 📂 Project Structure
+
+```
+Calmify
+│
+├── index.html
+├── css/
+├── js/
+├── images/
+├── assets/
+└── README.md
+```
+
+---
+
+# 📸 Screenshots
+
+> Add screenshots of your application here.
+
+Example:
+
+- Home Page
+- AI Chatbot
+- Mood Tracker
+- Meditation Section
+- Journal
+- Music Therapy
+
+---
+
+# 🚀 Future Enhancements
+
+- User Authentication
+- Cloud Database
+- Daily Wellness Reports
+- Personalized Recommendations
+- Dark Mode
+- Mobile App
+- Mood Analytics Dashboard
+
+---
+
+# 💻 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/AryaGhole/Calmify.git
+```
+
+Move into the project directory
+
+```bash
+cd Calmify
+```
+
+Run the application
+
+```
+Open index.html
+```
+
+---
+
+# 👩‍💻 Developed By
+
+**Arya Ghole**
+
+Computer Science Engineering (AI & ML)
+
+---
+
+# 📌 Disclaimer
+
+This project was developed for educational and learning purposes. It has been customized and enhanced with additional features to demonstrate web development and AI integration concepts.
 
 ---
 
 <p align="center">
+
+⭐ If you like this project, consider giving it a star!
+
+</p>
   Made with ❤ from India.
 </p>
 
