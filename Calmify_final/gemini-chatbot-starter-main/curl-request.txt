@@ -1,0 +1,30 @@
+i need help adjusting this code:
+
+this js function takes in a chatelement and userMessage and returns 
+back the userMessage in the p element back to the user
+const generateResponse = (chatElement,userMessage) => {
+    const messageElement = chatElement.querySelector("p");
+
+    messageElement.textContent = userMessage;
+
+    chatbox.scrollTo(0, chatbox.scrollHeight);
+}
+Edit this function to call openAPI URL https://api.openai.com/v1/chat/completions instead 
+and display the response back to the result
+This function will run in the browser there is no jquery
+
+
+
+curl https://api.openai.com/v1/chat/completions -H "Content-Type: application/json" -H"Authorization: Bearer $OPENAI_API_KEY"  -d '{
+"model": "gpt-3.5-turbo",
+"messages": [
+{
+"role": "system", 
+"content": "You are a helpful assistant, you provide short and brief responses to best of your ability"
+},
+{
+"role": "user",
+"content": user_prompt
+}
+]
+}'
