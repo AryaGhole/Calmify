@@ -98,16 +98,8 @@ Calmify
 
 # 📸 Screenshots
 
-> Add screenshots of your application here.
+<img width="955" height="500" alt="image" src="https://github.com/user-attachments/assets/267afae7-7c20-4b49-ab34-ec3acb6531bd" />
 
-Example:
-
-- Home Page
-- AI Chatbot
-- Mood Tracker
-- Meditation Section
-- Journal
-- Music Therapy
 
 ---
 
@@ -145,11 +137,14 @@ Open index.html
 
 ---
 
-# 👩‍💻 Developed By
+## 👥 Team
 
-**Arya Ghole**
+This project was developed as part of an academic project by:
 
-Computer Science Engineering (AI & ML)
+- Ananya Dongare
+- Arya Ghole
+- Kimaya K Kanyalkar
+  
 
 ---
 
